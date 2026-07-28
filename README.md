@@ -34,14 +34,13 @@ Product page screenshot
 <img width="734" height="435" alt="product page 4" src="https://github.com/user-attachments/assets/f5111e55-80d7-4287-9e1a-2c55d43b5c4e" />
 <img width="734" height="428" alt="Product page 5" src="https://github.com/user-attachments/assets/441d6ed4-a2ad-4330-905b-8067788d053d" />
 <img width="737" height="396" alt="Product page 6" src="https://github.com/user-attachments/assets/65011aa4-1b5b-49b2-8ab5-25c9c90915b6" />
-
 About Page
 <img width="734" height="435" alt="About page1 " src="https://github.com/user-attachments/assets/045425a7-81d8-45e8-b48f-6b0a136c5469" />
 <img width="734" height="243" alt="About page2" src="https://github.com/user-attachments/assets/69dbad58-4eeb-46c4-8448-3f4fa33364ea" />
 <img width="734" height="391" alt="About page 3" src="https://github.com/user-attachments/assets/89ca42fd-cf22-445b-bdb9-83e50d39bc06" />
 
 Cantact Page
-<img width="734" height="391" alt="About page 3" src="https://github.com/user-attachments/assets/87f80fdb-4410-4a87-a55c-cbfaf015eac4" />
+<img width="734" height="421" alt="Contact page" src="https://github.com/user-attachments/assets/fb155e59-41c7-4365-8199-a560f447d3a3" />
 
 
 
