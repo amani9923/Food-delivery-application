@@ -1,4 +1,4 @@
-# Food-delivery-application
+# Food-delivery-Rwanda food (E-Commerce project)
 Rwanda Bites (Fresh Bites)
 
 
